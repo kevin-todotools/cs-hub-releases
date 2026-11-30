@@ -1,6 +1,6 @@
 {
-  "version": "0.5.5",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.5.tar.gz",
-  "sha256": "f03bcecb921e01c458a02d5e45d7bc0f6361382a8150de814d596984cab52b3b",
-  "notes": "0.5.5：AI 回覆旁「✎ 糾正」直接寫進知識庫；送進知識庫按鈕結案後也看得到。"
+  "version": "0.5.6",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.6.tar.gz",
+  "sha256": "64892caf71b575048edebd42bd39f62a56b84265c11d904967b74a4457f54531",
+  "notes": "0.5.6：帳號填入 token 後自動補抓最近 14 天的圖片；沒檔案的媒體訊息標示原因。"
 }
