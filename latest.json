@@ -1,6 +1,6 @@
 {
-  "version": "0.4.9",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.9.tar.gz",
-  "sha256": "5f297f1ecf059e469ab2e011da95d86f18e1c1c43b2f67c63c04e2c8ce495ff8",
-  "notes": "0.4.9：知識庫可匯入網頁（商品頁／說明頁 → AI 整理 → 待確認）。"
+  "version": "0.4.10",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.10.tar.gz",
+  "sha256": "66f14a47c9a105f6d0729b405790c2109ad8ec1de3d6dd625d7a9077596b918b",
+  "notes": "0.4.10：匯入網頁支援分類頁，自動列出商品頁一鍵全部整理。"
 }
