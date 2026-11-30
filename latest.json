@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.0.tar.gz",
-  "sha256": "3be9f29e3291d2ae27a9f51c9620e471fc1233d1f00366cfd58152d798e2e505",
-  "notes": "0.5.0：自動指派（上限＋輪流）、客服可見範圍、我的待辦、主管團隊進度、AI 回完自動結案。"
+  "version": "0.5.1",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.1.tar.gz",
+  "sha256": "0b5cecb1a600bde2a3f309be843783003f3b89edc039f63c2690e4c24379f694",
+  "notes": "0.5.1：售前／售後分派、外部客服模式（廠商用原生 LINE）、AI 不再編造 ID、連續訊息不漏回。"
 }
