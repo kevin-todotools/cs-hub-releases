@@ -1,6 +1,6 @@
 {
-  "version": "0.4.11",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.11.tar.gz",
-  "sha256": "65e4d3ffb285d900ae002e0bf2d0b97457751c75ca2a5ccb3df1e201098e029e",
-  "notes": "0.4.11：匯入網頁獨立分頁、知識全帳號共用；帳號可設負責範圍與 LINE ID，AI 會把別的帳號範圍的問題引導過去。"
+  "version": "0.4.12",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.12.tar.gz",
+  "sha256": "1966c5713b3e06d8a96eadfec4034520fb18da0539d5342a2a42f5be223b86ca",
+  "notes": "0.4.12：交回 AI 會立刻處理客人未回的訊息；匯入網頁獨立分頁、知識共用、跨帳號引導。"
 }
