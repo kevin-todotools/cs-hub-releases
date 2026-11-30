@@ -1,8 +1,8 @@
 {
- "version": "0.5.11",
- "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.11.tar.gz",
- "sha256": "65cbcf305af9d4bf62df65ec664dc9f1b9f02e3567ef0126f90d08a426d18163",
- "size": 128177,
- "notes": "「異常」分頁；補抓客人名稱",
+ "version": "0.5.12",
+ "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.12.tar.gz",
+ "sha256": "e51e0bf62848263b8df3f670d255cc68bcadee3f007b3383c4aeb830e4cbe1a8",
+ "size": 129267,
+ "notes": "封鎖客人：主管可封鎖，訊息留檔但 AI 不回、不進佇列",
  "published_at": "2026-11-30"
 }
