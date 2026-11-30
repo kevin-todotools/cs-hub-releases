@@ -1,6 +1,6 @@
 {
-  "version": "0.5.2",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.2.tar.gz",
-  "sha256": "1f2cd430b15ce6efe41671c61c8fb152beaa06f4dd0601ab24d66616a26d3620",
-  "notes": "0.5.2：匯入網頁的知識一定帶商品名、多款式分開；外部客服未登記時 AI 不停手。"
+  "version": "0.5.3",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.3.tar.gz",
+  "sha256": "83e018aba32f21a4b0a56a3fc982b9580351e794a77167c6c6e174753195c930",
+  "notes": "0.5.3：網頁萃取輸出過長被截斷時仍能救回條目。"
 }
