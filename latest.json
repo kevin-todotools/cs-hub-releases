@@ -1,8 +1,8 @@
 {
- "version": "0.5.8",
- "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.8.tar.gz",
- "sha256": "f6425ea9f35abb9725c74473965ac8d44d380ce70e039ae70e55fdf426f89187",
- "size": 123792,
- "notes": "系統訊息（綁定驗證碼）對話直接結案，不進 AI 中",
+ "version": "0.5.9",
+ "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.9.tar.gz",
+ "sha256": "b611580684f574e165db901407775df93d6960d82b223aa68b3d405430507e6d",
+ "size": 126189,
+ "notes": "主管可切換下屬工作台、隨時介入回覆並留下介入紀錄",
  "published_at": "2026-11-30"
 }
