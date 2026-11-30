@@ -1,6 +1,6 @@
 {
-  "version": "0.5.3",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.3.tar.gz",
-  "sha256": "83e018aba32f21a4b0a56a3fc982b9580351e794a77167c6c6e174753195c930",
-  "notes": "0.5.3：網頁萃取輸出過長被截斷時仍能救回條目。"
+  "version": "0.5.4",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.4.tar.gz",
+  "sha256": "28a2ae2b4268763cb205a5e0d808c830132500225c69f26218f76565a8f6824e",
+  "notes": "0.5.4：對話一鍵「送進知識庫」，AI 讀整段含人工結論整理成待確認；網頁萃取截斷修正。"
 }
