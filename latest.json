@@ -1,6 +1,6 @@
 {
-  "version": "0.5.4",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.4.tar.gz",
-  "sha256": "28a2ae2b4268763cb205a5e0d808c830132500225c69f26218f76565a8f6824e",
-  "notes": "0.5.4：對話一鍵「送進知識庫」，AI 讀整段含人工結論整理成待確認；網頁萃取截斷修正。"
+  "version": "0.5.5",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.5.tar.gz",
+  "sha256": "f03bcecb921e01c458a02d5e45d7bc0f6361382a8150de814d596984cab52b3b",
+  "notes": "0.5.5：AI 回覆旁「✎ 糾正」直接寫進知識庫；送進知識庫按鈕結案後也看得到。"
 }
