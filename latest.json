@@ -1,8 +1,8 @@
 {
- "version": "0.5.9",
- "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.9.tar.gz",
- "sha256": "b611580684f574e165db901407775df93d6960d82b223aa68b3d405430507e6d",
- "size": 126189,
- "notes": "主管可切換下屬工作台、隨時介入回覆並留下介入紀錄",
+ "version": "0.5.10",
+ "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.10.tar.gz",
+ "sha256": "55cd7beacf584e95d62fe7444685971bc3aa590c74c60b896c10e8156aeb008e",
+ "size": 127287,
+ "notes": "新增「異常」分頁：任何對話可隨時丟進異常處理中，不會被自動結案",
  "published_at": "2026-11-30"
 }
