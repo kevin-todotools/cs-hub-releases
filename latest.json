@@ -1,6 +1,6 @@
 {
-  "version": "0.4.10",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.10.tar.gz",
-  "sha256": "66f14a47c9a105f6d0729b405790c2109ad8ec1de3d6dd625d7a9077596b918b",
-  "notes": "0.4.10：匯入網頁支援分類頁，自動列出商品頁一鍵全部整理。"
+  "version": "0.4.11",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.11.tar.gz",
+  "sha256": "65e4d3ffb285d900ae002e0bf2d0b97457751c75ca2a5ccb3df1e201098e029e",
+  "notes": "0.4.11：匯入網頁獨立分頁、知識全帳號共用；帳號可設負責範圍與 LINE ID，AI 會把別的帳號範圍的問題引導過去。"
 }
