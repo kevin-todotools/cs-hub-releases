@@ -1,6 +1,6 @@
 {
-  "version": "0.4.8",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.8.tar.gz",
-  "sha256": "bf352d748cc076d9d17174a2687bb0227427a78a499662639a25df43bba80381",
-  "notes": "0.4.8：知識萃取——AI 讀客服實際回覆整理成待確認知識，主管確認／跟 AI 討論後入庫；可匯入 Omnichat 對話紀錄。"
+  "version": "0.4.9",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.9.tar.gz",
+  "sha256": "5f297f1ecf059e469ab2e011da95d86f18e1c1c43b2f67c63c04e2c8ce495ff8",
+  "notes": "0.4.9：知識庫可匯入網頁（商品頁／說明頁 → AI 整理 → 待確認）。"
 }
