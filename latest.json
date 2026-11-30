@@ -1,6 +1,6 @@
 {
-  "version": "0.4.12",
-  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.4.12.tar.gz",
-  "sha256": "1966c5713b3e06d8a96eadfec4034520fb18da0539d5342a2a42f5be223b86ca",
-  "notes": "0.4.12：交回 AI 會立刻處理客人未回的訊息；匯入網頁獨立分頁、知識共用、跨帳號引導。"
+  "version": "0.5.0",
+  "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.0.tar.gz",
+  "sha256": "3be9f29e3291d2ae27a9f51c9620e471fc1233d1f00366cfd58152d798e2e505",
+  "notes": "0.5.0：自動指派（上限＋輪流）、客服可見範圍、我的待辦、主管團隊進度、AI 回完自動結案。"
 }
