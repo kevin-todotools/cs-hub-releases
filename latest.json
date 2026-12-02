@@ -1,8 +1,8 @@
 {
- "version": "0.5.12",
- "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.12.tar.gz",
- "sha256": "e51e0bf62848263b8df3f670d255cc68bcadee3f007b3383c4aeb830e4cbe1a8",
- "size": 129267,
- "notes": "封鎖客人：主管可封鎖，訊息留檔但 AI 不回、不進佇列",
- "published_at": "2026-11-30"
+ "version": "0.5.13",
+ "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.13.tar.gz",
+ "sha256": "5fdf4ba20d60e91e0fc0ed11f154cfcf1f64f2d220d10f670b455e352d956298",
+ "size": 131597,
+ "notes": "客服可傳圖片給客人（按鈕／貼上／拖曳）",
+ "published_at": "2026-12-02"
 }
