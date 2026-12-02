@@ -1,8 +1,8 @@
 {
- "version": "0.5.14",
- "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.14.tar.gz",
- "sha256": "2255d2a5c834a2f1e59a7144e8a28df53134c854530cd01fb61abcbf8106640d",
- "size": 133324,
- "notes": "傳圖前預覽縮圖；AI 模型退役時自動切換（修 12/1 起 AI 全部失敗）",
+ "version": "0.5.15",
+ "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.15.tar.gz",
+ "sha256": "82090dfb7f1cb47858f65517f5593445fc5e45663c8cce1c71d54811daf260cc",
+ "size": 134646,
+ "notes": "AI 模型每日健檢：失敗亮紅燈、退役自動切換",
  "published_at": "2026-12-02"
 }
