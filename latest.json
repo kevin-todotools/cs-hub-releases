@@ -1,8 +1,8 @@
 {
- "version": "0.5.15",
- "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.15.tar.gz",
- "sha256": "82090dfb7f1cb47858f65517f5593445fc5e45663c8cce1c71d54811daf260cc",
- "size": 134646,
- "notes": "AI 模型每日健檢：失敗亮紅燈、退役自動切換",
+ "version": "0.5.16",
+ "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.16.tar.gz",
+ "sha256": "847a58348b90df6e9f9f1be337bd52052f6795152f27d6e86149c3c0a2fb8dd6",
+ "size": 136178,
+ "notes": "「重大」分頁：取消／退貨／損壞／未收到／抱怨 獨立優先處理",
  "published_at": "2026-12-02"
 }
