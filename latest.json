@@ -1,8 +1,8 @@
 {
- "version": "0.5.13",
- "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.13.tar.gz",
- "sha256": "5fdf4ba20d60e91e0fc0ed11f154cfcf1f64f2d220d10f670b455e352d956298",
- "size": 131597,
- "notes": "客服可傳圖片給客人（按鈕／貼上／拖曳）",
+ "version": "0.5.14",
+ "url": "https://raw.githubusercontent.com/kevin-todotools/cs-hub-releases/main/releases/CS_Hub_v0.5.14.tar.gz",
+ "sha256": "2255d2a5c834a2f1e59a7144e8a28df53134c854530cd01fb61abcbf8106640d",
+ "size": 133324,
+ "notes": "傳圖前預覽縮圖；AI 模型退役時自動切換（修 12/1 起 AI 全部失敗）",
  "published_at": "2026-12-02"
 }
